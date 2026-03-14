@@ -1,3 +1,4 @@
+import java.util.Scanner;
 public class Java_Test_0005_Final_14502_Aditya {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
